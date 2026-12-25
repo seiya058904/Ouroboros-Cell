@@ -1,0 +1,5 @@
+Description:
+A tiny self-modifying integer machine: data becomes instructions, instructions reshape data. No hashes, no built-in RNGs.
+
+Topics:
+python, pseudorandom, cellular-automata, self-modifying-code, chaos, artificial-life

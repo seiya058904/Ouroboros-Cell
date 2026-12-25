@@ -1,5 +1,5 @@
 Description:
-A tiny self-modifying integer machine: data becomes instructions, instructions reshape data. No hashes, no built-in RNGs.
+A tiny pure-Python self-modifying integer machine: 128 cells, evolving instruction decoding, recursive rule composition, and ten co-evolving outputs. No hashes, no built-in RNGs.
 
 Topics:
-python, pseudorandom, cellular-automata, self-modifying-code, chaos, artificial-life
+python, pseudorandom, cellular-automata, self-modifying-code, chaos, artificial-life, complex-systems, rule-30
